@@ -11,14 +11,18 @@ A multi-threaded Python CLI HTTP dispatcher built with `requests` and `colorama`
 
 ## Set Up and Use
 
-1. Create and activate a virtual environment:
+1. Clone the repository and enter the folder:
+   git clone https://github.com/verybigboydanny/NGLFucker.git
+   cd NGLFucker
+
+2. Create and activate a virtual environment:
    python3 -m venv venv
    source venv/bin/activate
 
-2. Install dependencies:
+3. Install dependencies:
    pip install -r requirements.txt
 
-3. Run the CLI:
+4. Run the CLI:
    python3 cli.py
 
 Enter the target username, message, request count, optional thread count (default `10`), and optional delay in seconds (default `0`). Press `Ctrl + C` at any time to stop early, or let it stop automatically upon reaching the target count or encountering an HTTP `404`.
